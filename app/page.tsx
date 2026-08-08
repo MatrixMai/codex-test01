@@ -63,7 +63,7 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-copy">
           <p className="eyebrow"><span>31°14′N · 121°29′E</span><span>SHANGHAI, CHINA</span></p>
-          <h1>一座上海，<br /><em>十六种性格。</em></h1>
+          <h1>一座上海，<br /><em>十六种脾气。</em></h1>
           <p className="hero-lead">从梧桐掩映的老街，到海风吹拂的湿地。<br />越过熟悉的天际线，认识上海真正丰富的每一面。</p>
           <a href="#districts" className="explore-link"><span>探索十六区</span><b>↓</b></a>
         </div>
@@ -116,7 +116,7 @@ export default function Home() {
 
       <section className="guide" id="guide">
         <div className="guide-title"><p className="kicker">A LOCAL'S NOTE</p><h2>别急着<br />打卡。</h2></div>
-        <blockquote>“上海最好看的地方，常常在两个目的地之间。”</blockquote>
+        <blockquote>“上海不仅有纸醉金迷。上海最好看的地方，常常在两个目的地之间。”</blockquote>
         <div className="guide-tips">
           <div><span>01</span><h3>沿一条路走</h3><p>从建筑、树影和店铺变化里，读懂街区的生活肌理。</p></div>
           <div><span>02</span><h3>搭一次轮渡</h3><p>花两元穿过黄浦江，把城市天际线换一个方向看。</p></div>
