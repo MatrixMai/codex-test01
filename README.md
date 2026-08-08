@@ -26,7 +26,9 @@ npm run build
 
 ## 在线访问
 
-[https://shanghai-sixteen-districts.isabellading.chatgpt.site](https://shanghai-sixteen-districts.isabellading.chatgpt.site)
+[https://matrixmai.github.io/codex-test01/](https://matrixmai.github.io/codex-test01/)
+
+推送到 `main` 分支后，GitHub Actions 会自动构建并发布 GitHub Pages。
 
 ## License
 

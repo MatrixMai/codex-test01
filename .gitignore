@@ -18,6 +18,7 @@
 /.vinext/
 /out/
 /dist/
+/dist-pages/
 /.wrangler/
 /.vite/
 /.turbo/
